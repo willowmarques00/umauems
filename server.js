@@ -800,6 +800,15 @@ async function excluirUsuario(req, res) {
 async function router(req, res) {
   const url = new URL(req.url, `http://localhost:${PORT}`);
   const pathname = decodeURIComponent(url.pathname);
+  if (pathname === '/health') {
+    const db = await loadDb();
+    return send(res, 200, JSON.stringify({
+      status: 'ok',
+      storage: IS_CLOUD ? 'supabase' : 'local',
+      academicos: db.academicos.length,
+      updated_at: now()
+    }), 'application/json; charset=utf-8');
+  }
   if (pathname.startsWith('/assets/')) return serveFile(res, path.join(ROOT, pathname));
   if (pathname.startsWith('/uploads/')) return serveUpload(res, pathname.replace('/uploads/', ''));
   if (pathname === '/login' && req.method === 'GET') return send(res, 200, loginPage());
