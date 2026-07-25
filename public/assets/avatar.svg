@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Acadêmico sem foto">
+  <rect width="120" height="120" rx="60" fill="#dfe8e1"/>
+  <circle cx="60" cy="45" r="24" fill="#7ea88a"/>
+  <path d="M22 108c7-25 23-38 38-38s31 13 38 38" fill="#7ea88a"/>
+</svg>

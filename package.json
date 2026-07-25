@@ -1,0 +1,18 @@
+{
+  "name": "sistema-matricula-presenca-uma",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema de matrícula e presença UMA para Vercel e Supabase",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check api/index.js && node --check scripts/migrate-and-import.js",
+    "migrate:import": "node scripts/migrate-and-import.js"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
