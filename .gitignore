@@ -1,0 +1,12 @@
+node_modules/
+.vercel/
+.env
+.env.*
+!.env.example
+storage-local/
+*.log
+*.tmp
+
+.vercel
+.env*
+!.env.example
